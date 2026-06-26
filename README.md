@@ -1,5 +1,7 @@
 ## Hi, I'm Peter 👋
 
+🌐 [petergrecian.co.uk](https://www.petergrecian.co.uk) &nbsp;·&nbsp; ☁️ [Beautiful Clouds on YouTube](https://www.youtube.com/channel/UCXbk1ItK5B8RAqhUPNTX7zw)
+
 I build things at the intersection of **science, art, and hardware** — mostly
 in **Python**, often on a fleet of **Raspberry Pis**, and increasingly across
 AWS, GCP, and Cloudflare. A lot of my work is astrophotography and scientific
