@@ -22,6 +22,10 @@ reach out via my GitHub profile — I'm glad to share more.**
 - **[photography](https://github.com/PeterGrecian/photography)** — Camera & image-processing projects: stereoscopic video from a single moving camera (Cloud Batch rendered), sky time-lapse, and star-trail stacking.
 - **[splay](https://github.com/PeterGrecian/splay)** — Keyboard-driven still-image viewer with FITS support, hot-pixel masks, and a plugin architecture. A descendant of a tool I wrote at MPC in 1996 for SGI IRIX.
 
+### ☁️ Beautiful Clouds
+
+- **[Beautiful Clouds](https://www.youtube.com/channel/UCXbk1ItK5B8RAqhUPNTX7zw)** (YouTube) — A Raspberry Pi camera points at the sky all day and every evening auto-publishes a full-day cloud time-lapse: hourly and whole-day videos, timestamp burn-in, a randomly chosen backing track. The capture-and-render pipeline currently lives in my private monorepo — ask me if you'd like to see it (a standalone repo is on the way).
+
 ### 🌐 Web & infrastructure
 
 - **[mywebsite](https://github.com/PeterGrecian/mywebsite)** — My personal site (www.petergrecian.co.uk) served entirely from AWS Lambda behind API Gateway, fronted by Cloudflare — no static host, no server.
