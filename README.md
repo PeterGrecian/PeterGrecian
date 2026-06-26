@@ -24,7 +24,7 @@ reach out via my GitHub profile — I'm glad to share more.**
 
 ### ☁️ Beautiful Clouds
 
-- **[Beautiful Clouds](https://www.youtube.com/channel/UCXbk1ItK5B8RAqhUPNTX7zw)** (YouTube) — A Raspberry Pi camera points at the sky all day and every evening auto-publishes a full-day cloud time-lapse: hourly and whole-day videos, timestamp burn-in, a randomly chosen backing track. The capture-and-render pipeline currently lives in my private monorepo — ask me if you'd like to see it (a standalone repo is on the way).
+- **[Beautiful Clouds](https://www.youtube.com/channel/UCXbk1ItK5B8RAqhUPNTX7zw)** (YouTube) — A Raspberry Pi camera points at the sky all day and every evening auto-publishes a full-day cloud time-lapse: hourly and whole-day videos, timestamp burn-in, a randomly chosen backing track. The capture-and-render pipeline currently lives in my private monorepo — ask me if you'd like to see it (extracting it into a standalone **beautifulclouds** repo is on my list).
 
 ### 🌐 Web & infrastructure
 
